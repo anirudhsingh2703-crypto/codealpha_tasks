@@ -1,20 +1,14 @@
-# Stock Trading Platform
+# Student Grade Tracker
 
-A console-based Java simulation of a basic stock trading environment. It uses fictional/demo market prices and does not connect to a real exchange.
+A menu-driven Java console application for entering student records and managing subject grades.
 
 ## Features
 
-- Displays a small list of sample stocks and their prices.
-- Allows an investor to buy and sell shares.
-- Checks available cash before purchases and owned quantity before sales.
-- Tracks cash balance, share holdings, portfolio value, and total account value.
-- Records transaction history with date and time.
-- Simulates market price movement between -5% and +5%.
-- Uses OOP through `Stock`, `User`, and `Transaction` classes.
-
-## Starting balance
-
-Each new run starts with a demo cash balance of Rs. 100,000.
+- Add students and prevent duplicate names (case-insensitive).
+- Add grades from 0 to 100.
+- View an individual student's grades, average, highest score, and lowest score.
+- Display a summary report for all students.
+- Uses `ArrayList`, classes, objects, loops, methods, and input validation.
 
 ## Run
 
@@ -23,6 +17,10 @@ javac *.java
 java Main
 ```
 
-## Important note
+## Menu
 
-This is an educational simulation only. Stock names and prices are sample data, not live market information or investment recommendations.
+1. Add a student
+2. Add a grade
+3. View an individual student report
+4. View summary of all students
+5. Exit
